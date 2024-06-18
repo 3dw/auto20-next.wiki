@@ -6,7 +6,7 @@ addBook: function (uid: string) {
 - 定義一個名為 `addBook` 的方法，接收一個 `uid` 參數，類型為 `string`。
 
 ```javascript
-  this.book = this.book || []
+  this.book = this.book || []    // 解決名簿串列不存在時, 程式應該(卻沒有)新創一個空串列再做後續
 ```
 - 確保 `this.book` 不為 `null` 或 `undefined`。如果 `this.book` 為 `null` 或 `undefined`，則將其初始化為一個空陣列。
 
