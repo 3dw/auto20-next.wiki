@@ -1,8 +1,8 @@
 這段程式碼是一個 Vue.js 的元件，用於處理聊天訊息。以下是各部分的詳細解釋：
 
-元件導入和定義
-javascript
-複製程式碼
+### 元件導入和定義
+
+```javascript
 import { defineComponent } from 'vue';
 import { onValue, set, ref } from 'firebase/database';
 import { db, chatsRef } from '../firebase';
@@ -102,31 +102,34 @@ export default defineComponent({
     }
   }
 });
-詳細解釋
-導入依賴模組：
+```
 
-defineComponent：Vue.js 的組件定義函數。
-onValue, set, ref：從 Firebase 資料庫模組中導入的函數，用於監聽數據變化、設定數據和引用資料庫路徑。
-db, chatsRef：從 firebase 配置中導入的資料庫和聊天引用。
-mix：從 mixins/mix.ts 導入的混入，可能包含共享的邏輯或屬性。
-定義元件：
+### 詳細解釋
 
-name：元件名稱為 ChatBox。
-mixins：使用混入 mix。
-props：從父元件傳入的屬性，包括 uid、user 和 photoURL。
-data：元件的本地狀態，包括多個變量如 p、msg、key 等。
-監聽屬性變化：
+1. **導入依賴模組：**
+   - `defineComponent`：Vue.js 的組件定義函數。
+   - `onValue, set, ref`：從 Firebase 資料庫模組中導入的函數，用於監聽數據變化、設定數據和引用資料庫路徑。
+   - `db, chatsRef`：從 `firebase` 配置中導入的資料庫和聊天引用。
+   - `mix`：從 `mixins/mix.ts` 導入的混入，可能包含共享的邏輯或屬性。
 
-當 label 變化時，更新 key 的值。
-方法：
+2. **定義元件：**
+   - `name`：元件名稱為 `ChatBox`。
+   - `mixins`：使用混入 `mix`。
+   - `props`：從父元件傳入的屬性，包括 `uid`、`user` 和 `photoURL`。
+   - `data`：元件的本地狀態，包括多個變量如 `p`、`msg`、`key` 等。
 
-preview：創建一個消息預覽對象 o，包含用戶 ID、名稱、消息內容、標籤等，並將其設置為 p。
-addChat：添加新的聊天消息至 chats 陣列，並將其更新至 Firebase 資料庫。
-loginGoogle：觸發 loginGoogle 事件，應該是調用父元件中的 Google 登錄方法。
-fil：過濾和排序聊天消息，返回過濾和排序後的消息列表。
-reCount：重新計算未讀消息數量，並將其存儲在本地儲存中。
-元件掛載時：
+3. **監聽屬性變化：**
+   - 當 `label` 變化時，更新 `key` 的值。
 
-使用 onValue 監聽 chatsRef 的數據變化，並更新 chats 狀態。
-從本地儲存中獲取未讀消息數量，並初始化 read。
+4. **方法：**
+   - `preview`：創建一個消息預覽對象 `o`，包含用戶 ID、名稱、消息內容、標籤等，並將其設置為 `p`。
+   - `addChat`：添加新的聊天消息至 `chats` 陣列，並將其更新至 Firebase 資料庫。
+   - `loginGoogle`：觸發 `loginGoogle` 事件，應該是調用父元件中的 Google 登錄方法。
+   - `fil`：過濾和排序聊天消息，返回過濾和排序後的消息列表。
+   - `reCount`：重新計算未讀消息數量，並將其存儲在本地儲存中。
+
+5. **元件掛載時：**
+   - 使用 `onValue` 監聽 `chatsRef` 的數據變化，並更新 `chats` 狀態。
+   - 從本地儲存中獲取未讀消息數量，並初始化 `read`。
+
 這段程式碼展示了一個完整的聊天功能的實現，從消息的預覽、添加到資料庫的更新，以及未讀消息的計算。這些功能結合在一起，形成了一個功能完整的聊天元件。
