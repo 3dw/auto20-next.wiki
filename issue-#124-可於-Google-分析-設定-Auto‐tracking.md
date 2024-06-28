@@ -1,11 +1,12 @@
-[bestian](https://github.com/bestian) commented(https://github.com/3dw/auto20-next/issues/124#issue-2355288424)
-優點: 可以追查用戶進到每一個route的情況
+# [bestian](https://github.com/bestian) commented(https://github.com/3dw/auto20-next/issues/124#issue-2355288424)
 
-技術文檔
+##  優點: 可以追查用戶進到每一個route的情況
+
+## * 技術文檔
 
 https://matteo-gabriele.gitbook.io/vue-gtag/auto-tracking
 
-這個頁面是介紹如何在 Vue 應用程式中使用 vue-gtag 套件來實現 Google Analytics 的自動追蹤功能。
+## * 這個頁面是介紹如何在 Vue 應用程式中使用 vue-gtag 套件來實現 Google Analytics 的自動追蹤功能。
 
 ### 主要內容包括：
 
