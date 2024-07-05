@@ -1,3 +1,10 @@
+20240705 Summary:
+
+1. Running **yarn build** followed by **yarn deploy** will automatically deploy to the gh-pages branch, as it is configured in the [GitHub Pages settings page](https://github.com/3dw/auto20-next/settings/pages). This will update [https://we.alearn.org.tw/](https://we.alearn.org.tw/).
+
+1. Directly pushing the rebuilt code to https://github.com/3dw/auto20-next will update [https://auto20-next.pages.dev/#/](https://auto20-next.pages.dev/#/).
+
+
 使用 Yarn 來重新編譯並發佈專案到 Cloudflare Pages，可以按照以下步驟操作：
 
 1. **Fork 專案**
@@ -56,9 +63,3 @@
    - 完成設定後，Cloudflare Pages 會自動從 GitHub 獲取專案並發佈到 `pages.dev` 網址
 
 完成以上步驟後，你的專案應該會被編譯並發佈到 https://auto20-next.pages.dev/。
-
-20240705 Summary:
-
-1. Running **yarn build** followed by **yarn deploy** will automatically deploy to the gh-pages branch, as it is configured in the [GitHub Pages settings page](https://github.com/3dw/auto20-next/settings/pages). This will update [https://we.alearn.org.tw/](https://we.alearn.org.tw/).
-
-1. Directly pushing the rebuilt code to https://github.com/3dw/auto20-next will update [https://auto20-next.pages.dev/#/](https://auto20-next.pages.dev/#/).
