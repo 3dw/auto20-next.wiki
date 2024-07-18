@@ -1,0 +1,1 @@
+yarn add gh-pages --dev 和CNAME
